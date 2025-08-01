@@ -1,0 +1,557 @@
+* {
+    box-sizing: border-box;
+
+    margin: 0;
+}
+
+
+@font-face {
+    font-family:"Montserrat-Bold" ;
+    src: url(../Montserrat/static/Montserrat-Bold.ttf);
+}
+
+
+@font-face {
+    font-family: "Poppins-Regular" ;
+    src: url(../Poppins/Poppins-Regular.ttf);
+}
+
+body{
+    scroll-behavior: smooth;
+     font-family: "Poppins-Regular"
+}
+body h1{     font-family:"Montserrat-Bold" ;
+}
+
+
+nav .container a {
+    color: white;
+}
+
+nav .navbar-nav .nav-link.active {
+    color: white;
+    position: relative;
+}
+
+nav .navbar-nav .nav-link.show {
+    color: white;
+}
+
+nav .navbar-nav .nav-link.active::after {
+    content: "";
+    width: 80%;
+    height: 1px;
+    background-color: white;
+    left: 50%;
+    transform: translateX(-50%);
+    /* right: 0; */
+    bottom: 8px;
+    position: absolute;
+}
+
+.home {
+    background-image: url(../images/bg.jpg);
+    background-size: cover;
+    /* background-position: center; */
+    height: 100vh;
+    position: relative;
+}
+
+.home .layer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.home .hometext h1 {
+ 
+    text-align: center;
+
+}
+
+.home .hometext h1::after {
+   
+    content: " | ";
+    animation: typing 5s  infinite alternate ;
+    animation-delay: 1s;
+    text-align: center;
+}
+
+@keyframes typing {
+
+    0%{
+        content: " D|";
+    }
+    2%{
+        content: " De|";
+    }
+    4%{
+        content: " Dev|";
+    }
+    6%{
+        content: " Deve|";
+    }
+    8%{
+        content: " Devel|";
+    }
+    10%{
+        content: " Develo|";
+    }
+    12%{
+        content: " Develop|";
+    }
+    14%{
+        content: " Develope|";
+    }
+    16%{
+        content: " Developer|";
+    }
+    18%{
+        content: " Develope|";
+    }
+    20%{
+        content: " Develo|";
+    }
+    22%{
+        content: " Devel|";
+    }
+    24%{
+        content: " Deve|";
+    }
+    26%{
+        content: " Dev|";
+    }
+    28%{
+        content: " De|";
+    }
+    30%{
+        content: " D|";
+    }
+    32%{
+        content: " |";
+    }
+
+    34%{
+        content: " De|";
+    }
+    36%{
+        content: " Des|";
+    }
+    38%{
+        content: " Desi|";
+    }
+    40%{
+        content: " Desig|";
+    }
+    42%{
+        content: " Design|";
+    }
+    44%{
+        content: " Designe|";
+    }
+    46%{
+        content: " Designer|";
+    }
+    48%{
+        content: " Designe|";
+    }
+    50%{
+        content: " Design|";
+    }
+    52%{
+        content: " Desig|";
+    }
+    54%{
+        content: " Desi|";
+    }
+    56%{
+        content: " Desi|";
+    }
+    58%{
+        content: " Des|";
+    }
+    60%{
+        content: " De|";
+    }
+    62%{
+        content: " D|";
+    }
+    64%{
+        content: " L|";
+    }
+
+    66%{
+        content: " La|";
+    }
+    68%{
+        content: " Lar|";
+    }
+    70%{
+        content: " Larr|";
+    }
+    72%{
+        content: " Larry|";
+    }
+    74%{
+        content: " Larry D|";
+    }
+    76%{
+        content: " Larry Da|";
+    }
+    78%{
+        content: " Larry Dan|";
+    }
+    80%{
+        content: " Larry Dani|";
+    }
+    82%{
+        content: " Larry Danie|";
+    }
+    84%{
+        content: " Larry Daniel|";
+    }
+    86%{
+        content: " Larry Daniels|";
+    }
+    88%{
+        content: " Larry Daniel|";
+    }
+    90%{
+        content: " Larry Danie|";
+    }
+    91%{
+        content: " Larry Dani|";
+    }
+    92%{
+        content: " Larry Dan|";
+    }
+    93%{
+        content: " Larry Da|";
+    }
+    94%{
+        content: " Larry D|";
+    }
+    95%{
+        content: " Larry |";
+    }
+    96%{
+        content: " Larr|";
+    }
+    97%{
+        content: " Lar |";
+    }
+    98%{
+        content: " La |";
+    }
+    99%{
+        content: " L |";
+    }
+    100%{
+        content: " |";
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.home .homeicon .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.home .row p {
+    line-height: 10px;
+}
+
+.about .progress {
+    height: 30px;
+    background-color: #f7f7f7;
+
+}
+
+.about .btn1 {
+    background-color: black;
+}
+.about .btn1:hover {
+    background-color: white;
+    color: black;
+}
+
+.about .btn2 {
+    background-color: white;
+}
+.about .btn2:hover{
+    background-color: black;
+    color: white;
+}
+
+.about .img{background-image: url(../images/dots.png);
+
+background-repeat: repeat;
+
+position: relative;}
+.about .img img{position: relative;
+bottom: 20px;
+left: 20px;}
+.services {
+    background-color: #f7f7f7;
+}
+
+.services h1,
+.portfolio h1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: #343434;
+}
+
+.services .icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #f4f4f4;
+    transition: 1s all;
+}
+
+.services .icon i {
+    transition: 1s all;
+}
+
+.services .inner:hover .icon {
+    background-color: black;
+}
+
+.services .inner:hover .icon i {
+    color: white;
+}
+
+
+
+.portfolio nav .nav {
+    border: none;
+}
+
+.portfolio nav .nav-tabs .nav-link {
+    border: none;
+}
+
+.portfolio nav .nav-tabs .nav-link {
+    color: black;
+    font-weight: 700;
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+    position: relative;
+}
+
+.nav-tabs .nav-item.show .nav-link::after,
+.nav-tabs .nav-link.active::after {
+    position: absolute;
+    content: "";
+    left: 0;
+    right: 0;
+    bottom: 5px;
+    width: 100%;
+    height: 2px;
+    background-color: black;
+}
+
+#nav-tabContent .tab-pane .inner .img .layer {
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+
+    background-color: white;
+    transform: translateY(10%);
+    transition: 0.2s all;
+    opacity: 0;
+}
+
+#nav-tabContent .inner .img:hover .layer {
+
+    transform: translateY(0);
+    opacity: 1;
+}
+
+#nav-tabContent .inner .icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: black;
+}
+
+#nav-tabContent .inner .icon:hover {
+    background: white;
+    border: 1px solid black;
+}
+
+#nav-tabContent .inner .icon:hover i {
+    color: black;
+}
+
+.inner .icon i {
+    color: white;
+}
+
+.test .carousel-inner .img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: auto;
+
+}
+
+.test,
+.team {
+    background-color: #F7F7F7;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #869791;
+}
+
+.test .container {
+    width: 70%;
+}
+
+.test .carousel-inner p {
+    word-spacing: 2px;
+    line-height: 1.6;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.test .carousel-inner span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.stats .icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.stats h3,
+{
+font-weight: 900;
+font-size: 30px;
+}
+
+/* .team {
+    height: 110vh;
+} */
+
+.team .card .card-body {
+    background-color: rgba(52, 52, 52, .8);
+    color: white;
+}
+
+.team .card .img {
+    position: relative;
+    transition: 2s all;
+}
+
+.team .card .img .layer {
+    transform: rotateY(180deg) scale(0.5, 0.5);
+    position: absolute;
+    opacity: 0;
+    left: 5px;
+    top: 5px;
+    right: 5px;
+    bottom: 5px;
+    background-color: white;
+    transition: 0.7s all;
+}
+
+.team .card .img:hover .layer {
+    opacity: 1;
+    transform: rotateY(0deg) scale(1, 1);
+
+
+}
+
+.team .card .icons .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team .card .icons .icon:hover {
+    background-color: white;
+    border: 1px solid black;
+}
+
+.team .card .icons .icon:hover i {
+    color: black;
+}
+
+.contact h1 {
+    font-size: 40px;
+
+}
+
+.contact .icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #EEEEEE;
+
+}
+.contact .icon i{
+    color: black;
+}
+
+.contact .icon:hover {
+
+    background-color: black;
+
+
+}
+.contact input,
+.contact textarea{
+    width: 100%;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px;
+    background: #f4f4f4;
+}
+
+.copyright {
+    color: #748182;
+    font-size: 13px;
+}
+.contact .icon:hover i{
+    color: white;
+}
+
+@media (min-width: 768px) {
+    nav .navbar-nav .nav-link a {
+        margin-right: 20px;
+    }
+}
